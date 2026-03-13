@@ -1,0 +1,14 @@
+{
+  "appId": "com.homemade-stream-deck.app",
+  "productName": "Homemade Stream Deck",
+  "directories": {
+    "output": "out"
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "mac": {
+    "category": "public.app-category.utilities",
+    "target": "dmg"
+  }
+}
